@@ -1,0 +1,58 @@
+/* ChatGPT Response Collapser */
+
+/* Clickable user turn — subtle left-border hint */
+.gptc-prompt {
+  cursor: pointer;
+  border-left: 3px solid transparent;
+  padding-left: 2px;
+  transition: border-color 0.15s;
+  box-sizing: border-box;
+}
+
+.gptc-prompt:hover {
+  border-left-color: #1a73e8;
+}
+
+/* ▶/▼ indicator appended inside the user turn */
+.gptc-indicator {
+  display: inline-block;
+  margin-left: 8px;
+  font-size: 11px;
+  color: #80868b;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  vertical-align: middle;
+  user-select: none;
+  pointer-events: none;
+}
+
+.gptc-prompt:hover .gptc-indicator {
+  color: #1a73e8;
+}
+
+/* Floating toolbar — top-right corner */
+#gptc-toolbar {
+  position: fixed;
+  top: 12px;
+  right: 16px;
+  z-index: 9999;
+  display: flex;
+  gap: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+#gptc-toolbar button {
+  background: #f8f9fa;
+  border: 1px solid #dadce0;
+  border-radius: 4px;
+  color: #5f6368;
+  cursor: pointer;
+  font-size: 12px;
+  padding: 5px 10px;
+  white-space: nowrap;
+  transition: background-color 0.15s, box-shadow 0.15s;
+}
+
+#gptc-toolbar button:hover {
+  background: #e8eaed;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+}
